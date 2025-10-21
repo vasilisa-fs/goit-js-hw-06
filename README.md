@@ -1,2 +1,2 @@
-# goit-js-hw-05
-This is my 5th JS homework
+# goit-js-hw-06
+This is my 6th JS homework
